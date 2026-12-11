@@ -1,0 +1,51 @@
+{
+  "rain-close-fix": {
+    "title": "Rain sensor stays dead after a rain closing: auto-follows-j527 + kl15-session-break",
+    "status": "car (Passat B7, 1K0 rain sensor, HW 422 SW 0475 R), since October 2026; also in the emulator",
+    "suffix": "RCFIX",
+    "doc": "docs/rain-close-fix.md",
+    "hunks": [
+      {
+        "addr": "00C200",
+        "part": "ksb",
+        "note": "10 ms task: call session_break instead of lin_schedule_manager",
+        "old": "80",
+        "new": "84"
+      },
+      {
+        "addr": "00C202",
+        "part": "ksb",
+        "note": "10 ms task: call session_break instead of lin_schedule_manager",
+        "old": "6ca0",
+        "new": "0096"
+      },
+      {
+        "addr": "048C88",
+        "part": "afj",
+        "note": "KL15-off branch of the stalk-to-LIN builder: call stalk_off",
+        "old": "c49fd8b26417b0b2",
+        "new": "80ff78c900000000"
+      },
+      {
+        "addr": "055600",
+        "part": "afj",
+        "note": "stalk_off stub (erased flash)",
+        "old": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "new": "c49fd8b26407b0b2c4dfe697b225c4d758aa8a25843fbb94c73e0f000132c4cfb994ca1524579d94c6528c522b06010008004b51eb519a0da457678ee051d20584576d8ee051a20500324437058e443f038e7f00"
+      },
+      {
+        "addr": "055800",
+        "part": "ksb",
+        "note": "session_break stub (erased flash)",
+        "old": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+        "new": "a45785b3ca560100a45f7d8ecb5e010084678d80445f8c80846f8b80616ad22d626a824544078a806052da0564078880bc073c0ac4e7db9ce2052d06555e0000646f8880605af2156062da15e46f89802c06555e0000ec69ea0d64078880016a446f8a802d0632000000446f8b800032bf078eb1bc07f8096052b20da46f8b805f6a446f8b80da0d44078a80bc07e009026a446f8a802d066e000000446f8b807f00605af205a46f8b805f6a446f8b808afd44078a80bc07b609"
+      }
+    ],
+    "outputs": {
+      "d9fe48c1d241536aa6a7e84cf0eb0f4a22fcd485d6101aeb2a8a135e6dc30fb5": "7a593ffa0e043eefcdac37f5b2f10126e9073e2cb02e81c797b68ee1d3676ca5",
+      "0cc6cd59aba65f257299bb78f5b3b38a7b8715e5eca692eb249781b01d47992f": "d61d6eab50e7ff3c4917485d3677f65585b071a9bc4ac7fd776023fbf434c53e",
+      "b3cd02becd88f0fe23e3880dad1fa1250dd316a8da055712f9ba34005b489a47": "01c888d85fe40e0e8de7eab04a0c7e99f42715b95a23f8a9d2e0bbdef91b75df",
+      "1b1acee73ea2a0c66dbd098c48b761902a940b32d03e7292a6630d09ef54e891": "68a4b0f10408fc8eb6177909a7c3f7f32233a58a3e4fa837e8533bfa14bf20e5"
+    }
+  }
+}

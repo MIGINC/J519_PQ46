@@ -1,0 +1,5 @@
+__pycache__/
+*.sgo
+*.bin
+.benchmarks/
+.pytest_cache/

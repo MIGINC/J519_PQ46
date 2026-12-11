@@ -1,0 +1,29 @@
+{
+ "schema": "j519pq46-bases/1",
+ "bases": {
+  "d9fe48c1d241536aa6a7e84cf0eb0f4a22fcd485d6101aeb2a8a135e6dc30fb5": {
+   "file": "3AA937087N__0475.sgo",
+   "part": "3AA 937 087 N",
+   "sw": "0475",
+   "tested": false
+  },
+  "0cc6cd59aba65f257299bb78f5b3b38a7b8715e5eca692eb249781b01d47992f": {
+   "file": "3AA937087P__0475.sgo",
+   "part": "3AA 937 087 P",
+   "sw": "0475",
+   "tested": false
+  },
+  "b3cd02becd88f0fe23e3880dad1fa1250dd316a8da055712f9ba34005b489a47": {
+   "file": "3AA937087Q__0475.sgo",
+   "part": "3AA 937 087 Q",
+   "sw": "0475",
+   "tested": false
+  },
+  "1b1acee73ea2a0c66dbd098c48b761902a940b32d03e7292a6630d09ef54e891": {
+   "file": "3AA937087R__0475.sgo",
+   "part": "3AA 937 087 R",
+   "sw": "0475",
+   "tested": true
+  }
+ }
+}
