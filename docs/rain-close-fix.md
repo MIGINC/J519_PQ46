@@ -1,7 +1,7 @@
 # `rain-close-fix`: the rain sensor after a rain close
 
 This recipe needs `3AA937087x__0475.sgo` (N, P, Q or R). It was tested in a car with the R file. It changes 281
-bytes in 5 places and the application checksum. The details of the investigation are in the blog (*link follows*).
+bytes in 5 places and the application checksum. The details of the investigation are in the blog: [Fixing Rain Closing on the Passat B7](https://kanzentrale.com/blog/Rain+Closing+Fix).
 
 ## Why the sensor stays dead
 

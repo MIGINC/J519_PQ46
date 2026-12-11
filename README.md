@@ -7,7 +7,7 @@ on again. This repo has a tested firmware patch for the BCM that stops this, and
 **your own** stock flash file (SGO).
 
 Tested in a Passat B7. The full investigation (how the fault was found, the rain sensor firmware, the emulator) is
-in the blog: *link follows*.
+in the blog: [Fixing Rain Closing on the Passat B7](https://kanzentrale.com/blog/Rain+Closing+Fix).
 
 This repo contains no VW files. You supply the SGO. The tool refuses a file that is not one of the stock SGOs that
 the patch was made for.
